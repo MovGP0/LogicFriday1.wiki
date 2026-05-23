@@ -7,4 +7,4 @@ To enter a function as one or more equations:
 3.  Terminate each equation with a semicolon.
 4.  To submit the equations(s) select **Equation \| Submi**t, or just press ENTER. To cancel equation entry select **Equation \| Cancel**, or press ESC.
 
-see also: [Equation Syntax](Syntax.md)
+see also: [[Equation Syntax]]

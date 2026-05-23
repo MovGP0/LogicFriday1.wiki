@@ -13,4 +13,4 @@ To create a gate diagram for a function entered by truth table or logic equation
 - When you map a function to a gate diagram, it will be minimized automatically if it is not already minimized.
 - When you optimize for standard logic ICs, Logic Friday may substitute NAND or NOR gates for inverters. For example, if the function requires three NAND gates and one inverter, the program will substitute a NAND for the inverter, saving an IC package. When a NAND gate is used as an inverter, only one of its inputs is used and the remaining inputs are committed to a constant logic 1. Similarly, when a NOR gate is used as an inverter, the unused inputs are committed to a constant logic 0.
 
-See also: [Gate diagram limitations](Limitations.md).
+See also: [[Gate diagram limitations]].

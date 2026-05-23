@@ -5,7 +5,7 @@ You can import a truth table for a function as a CSV file. Most spreadsheet appl
 The file must be formatted as follows:\
 
 1.  Any lines preceding the truth table must be blank or begin with the character '%' (comment).
-2.  The first line of the truth table must be the variable names in the form \<input variable cells\>\<empty cell\>\<output variable cells\>. For variable naming rules, see [Equation Syntax](Syntax.md).
+2.  The first line of the truth table must be the variable names in the form \<input variable cells\>\<empty cell\>\<output variable cells\>. For variable naming rules, see [[Equation Syntax]].
 3.  The truth table value lines must immediately follow the variable names line, and must be in the form \<input value cells\>\<empty cell\>\<output value cells\>. Valid values are '0', '1', and 'X'.
 4.  The truth table ends with a blank line, a comment, or end-of-file.
 

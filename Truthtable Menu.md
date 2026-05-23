@@ -4,7 +4,7 @@
 Open the truth table of the selected function for editing.
 
 **Show True and Don't Care**\
-Show only rows of the truth table for which an output is true or don't care. This is always the case when the function has been minimized and the [view](Menu_view.md) is set to minimized.
+Show only rows of the truth table for which an output is true or don't care. This is always the case when the function has been minimized and the [[view|View Menu]] is set to minimized.
 
 **Show All Rows**\
 Show all rows of the truth table. Available only if the view is set to unminimized.

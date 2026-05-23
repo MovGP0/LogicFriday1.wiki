@@ -12,8 +12,8 @@ The **Function List** shows all functions currently in memory, together with bas
 - *True*: For each output variable, the number of minterms for which the output is true. If there is more than one output variable, the counts are in truth table order, separated by commas.
 - *False*: For each output variable, the number of minterms for which the output is false.
 - *DC*: For each output variable, the number of minterms for which the output is a user-determined "Don't Care".
-- *PI*: If the function has been [minimized](Minimizing_fcn.md), the total number of prime implicants; otherwise "Unminimized."
-- *Gates*: If the function has been [mapped to gates](Mapping_fcn.md), the total number of gates; otherwise "Not mapped."
+- *PI*: If the function has been [[minimized|Minimizing a function]], the total number of prime implicants; otherwise "Unminimized."
+- *Gates*: If the function has been [[mapped to gates|Mapping a function to a gate diagram]], the total number of gates; otherwise "Not mapped."
 
 The **Truth Table** window shows the truth table for the currently selected function. If the function has been minimized you can show it in the truth table either as minimized or unminimized.
 

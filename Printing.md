@@ -10,4 +10,4 @@ To print a gate diagram or logic equation:
 **Notes:**\
 
 - When you print a gate diagram, Logic Friday will try to fit it onto a single sheet. If that cannot be done without making the diagram illegible, the diagram will be printed on two or more sheets in the style of a road atlas.
-- The truth table cannot be printed directly, but you can [export it](Exporting_TT.md) to a CSV file, which can be opened in a spreadsheet application and printed.
+- The truth table cannot be printed directly, but you can [[export it|Exporting a truth table]] to a CSV file, which can be opened in a spreadsheet application and printed.

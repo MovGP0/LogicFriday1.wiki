@@ -12,5 +12,5 @@ To enter a function by truth table:
 
 **Notes:**
 
-- Variable names are limited to 8 characters. For complete rules, see [Equation Syntax](Syntax.md).
+- Variable names are limited to 8 characters. For complete rules, see [[Equation Syntax]].
 - The **Truthtable** menu contains commands to make global changes to the the output values.
